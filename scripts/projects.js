@@ -642,6 +642,29 @@ function initProjectsScroll(editorialContainer) {
     return;
   }
 
+  // On mobile: skip the GSAP pin entirely, use simple scroll reveals
+  if (window.innerWidth < 768) {
+    wrapper.querySelectorAll(".ed-reveal").forEach((element) => {
+      gsap.fromTo(element,
+        { opacity: 0, y: 24 },
+        {
+          opacity: 1, y: 0, duration: 0.7, ease: "power2.out",
+          scrollTrigger: { trigger: element, start: "top 88%", toggleActions: "play none none reverse" }
+        }
+      );
+    });
+    wrapper.querySelectorAll(".ed-image-reveal").forEach((element) => {
+      gsap.fromTo(element,
+        { opacity: 0, scale: 0.97 },
+        {
+          opacity: 1, scale: 1, duration: 0.9, ease: "power2.out",
+          scrollTrigger: { trigger: element, start: "top 88%", toggleActions: "play none none reverse" }
+        }
+      );
+    });
+    return;
+  }
+
   setTimeout(() => {
     const containerWidth = editorialContainer.scrollWidth;
     const viewportWidth = window.innerWidth;

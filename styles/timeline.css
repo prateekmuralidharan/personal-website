@@ -887,17 +887,21 @@
         border-radius: 22px;
     }
 
+    /* Vertical stack — no more horizontal scroll */
     #staircase-content {
-        --timeline-rail-y: 1.4rem;
-        --timeline-card-offset: 2.55rem;
-        grid-auto-columns: minmax(240px, 82vw);
-        scroll-padding-inline: 5vw;
+        grid-auto-flow: row;
+        grid-template-columns: 1fr;
+        overflow-x: visible;
+        scroll-snap-type: none;
+        padding-top: 1rem;
+        padding-bottom: 3rem;
+        gap: 1rem;
     }
 
-    #staircase-content::before {
-        left: 5vw;
-        right: 5vw;
-    }
+    /* Hide the horizontal rail line and node/stem decorations */
+    #staircase-content::before { display: none; }
+    .timeline-card-node,
+    .timeline-card-stem { display: none; }
 
     .timeline-card-title {
         font-size: clamp(2rem, 10vw, 2.7rem);
