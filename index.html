@@ -2386,11 +2386,16 @@
         </button>
     </div>
     <script>
-        document.getElementById('mobileOpenSocials').addEventListener('click', () => {
-            document.body.classList.add('socials-open');
+        document.getElementById('mobileOpenSocials').addEventListener('click', (e) => {
+            e.stopPropagation();
+            // Delegate to the real trigger button so its full open logic runs
+            const btn = document.getElementById('openSocialsBtn');
+            if (btn) btn.click();
         });
-        document.getElementById('mobileOpenDevLog').addEventListener('click', () => {
-            document.body.classList.add('dev-log-open');
+        document.getElementById('mobileOpenDevLog').addEventListener('click', (e) => {
+            e.stopPropagation();
+            const btn = document.getElementById('openDevLogBtn');
+            if (btn) btn.click();
         });
     </script>
 </body>
