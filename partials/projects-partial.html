@@ -1,0 +1,41 @@
+<!-- THIRD VIEW: EDITORIAL -->
+<div class="editorial-wrapper" id="editorial-wrapper">
+  <div id="editorial-container">
+    <!-- Rendered via JS -->
+  </div>
+</div>
+
+<aside
+  class="project-reader"
+  id="project-reader"
+  aria-hidden="true"
+>
+  <div
+    class="project-reader__panel"
+    id="project-reader-panel"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="project-reader-title"
+  >
+    <div class="project-reader__grain" aria-hidden="true"></div>
+
+    <header class="project-reader__topbar">
+      <div class="project-reader__meta" id="project-reader-meta"></div>
+      <button
+        type="button"
+        class="project-reader__close link-hover"
+        id="project-reader-close"
+        aria-label="Close project reader"
+      >
+        Close
+      </button>
+    </header>
+
+    <div
+      class="project-reader__body"
+      id="project-reader-body"
+      data-lenis-prevent
+      tabindex="0"
+    ></div>
+  </div>
+</aside>

@@ -1,0 +1,301 @@
+[
+  {
+    "id": "personal-web",
+    "title": "Personal",
+    "strongTitle": "Portfolio",
+    "subtitle": "A portfolio, reading room, and living lab for product work, writing, and experiments.",
+    "type": "Digital Experience",
+    "color": "#c4473b",
+    "img": "project_images/personal_website.png",
+    "featureImage": "hero_images/hero_systems.png",
+    "gallery": [
+      "hero_images/hero_tools.png",
+      "hero_images/hero_ideas.png",
+      "hero_images/hero_curiosities.png"
+    ],
+    "galleryCaptions": [
+      "Plate 02 / Tools",
+      "Plate 03 / Ideas",
+      "Plate 04 / Curiosities"
+    ],
+    "tags": [
+      "HTML",
+      "CSS Systems",
+      "JavaScript"
+    ],
+    "reader": {
+      "issue": "Issue 01",
+      "layout": "magazine",
+      "kicker": "The website as proof of work",
+      "wallWords": [
+        "Breathe"
+      ],
+      "theme": {
+        "bg": "#8d342c",
+        "ink": "#f6e6dd",
+        "accent": "#ffdcb8",
+        "border": "rgba(246, 230, 221, 0.16)",
+        "surface": "rgba(66, 21, 17, 0.24)"
+      },
+      "message": "The goal was to make the website explain the person behind the work. It should feel calm to read, clear to navigate, and alive enough to show that the work is still moving.",
+      "intro": "This is the project that introduces everything else. It has to show the work, the taste, and the thinking in one place.",
+      "featureCaption": "Lead conceptual plate for the project: a single-object studio image with generous negative space, used to keep the spread feeling editorial instead of purely documentary.",
+      "customMessage": "A reader should understand three things quickly: what I make, how I think, and why this site feels different from a standard portfolio.",
+      "galleryLabel": "Selected Plates",
+      "galleryNote": "Conceptual companion imagery drawn from the site language: one object, bold studio color, and enough negative space to make each frame feel like a magazine plate.",
+      "storySections": [
+        {
+          "label": "Why This Exists",
+          "text": "Most portfolios flatten a person into thumbnails and a polite about page. I wanted a format that could hold projects, writing, experiments, and unfinished thoughts without making everything feel identical."
+        },
+        {
+          "label": "How The Site Reads",
+          "text": "Each section has a job. The hero sets tone. The timeline gives context. The project spreads slow the reader down. The system log keeps the whole site feeling current rather than archived."
+        },
+        {
+          "label": "How It Is Built",
+          "text": "The site stays intentionally lightweight: plain HTML, CSS, and JavaScript. That keeps it easy to reshape, quick to update, and flexible enough for new ideas to appear without rebuilding the whole system."
+        }
+      ],
+      "story": [
+        "The starting point was simple: most portfolios compress a person into a grid of thumbnails and a polite about page. That format can show output, but it rarely shows temperament. I wanted something that could hold product work, writing, experiments, and in-progress thinking without flattening them into the same shape.",
+        "That decision shaped the whole structure. The hero establishes tone, the operating timeline gives career context, the project section opens into reading spreads instead of generic case study pages, and the system log makes the site feel active rather than archived. Each section carries a different mood, but they still belong to the same publication.",
+        "Underneath the visuals, the build stays intentionally lightweight. It is a static site built with HTML, CSS, and JavaScript so new ideas can be tested quickly, sections can evolve independently, and the website can keep changing as the work changes."
+      ],
+      "quote": "A personal website should explain the work by the way it behaves.",
+      "buildNotes": [
+        "Editorial layout instead of a generic case-study template.",
+        "Static stack keeps the site lightweight and easy to evolve.",
+        "Motion is used to guide reading, not distract from it."
+      ],
+      "stats": [
+        {
+          "label": "Role",
+          "value": "Strategy / Design / Build"
+        },
+        {
+          "label": "Format",
+          "value": "Portfolio + Reading Room"
+        },
+        {
+          "label": "Stack",
+          "value": "HTML / CSS / JavaScript"
+        }
+      ],
+      "outro": "The site is not meant to feel finished once and forever. It is meant to stay readable, adaptable, and honest about work that is still growing."
+    }
+  },
+  {
+    "id": "heal",
+    "title": "heal",
+    "strongTitle": "App",
+    "subtitle": "A health-data reader that turns scattered medical reports into something structured, trackable, and actually understandable.",
+    "type": "Product Design",
+    "color": "#ee9bb8",
+    "img": "project_images/heal_thumbnail.png",
+    "featureImage": "project_images/heal_thumbnail.png",
+    "website": "healapp.co.in",
+    "gallery": [],
+    "galleryCaptions": [],
+    "tags": [
+      "AI Translation",
+      "React Native",
+      "Healthcare"
+    ],
+    "reader": {
+      "issue": "Issue 02",
+      "layout": "magazine",
+      "featureCaption": "Heal — turning scattered medical PDFs into a structured, living health record.",
+      "kicker": "Clarity for anxious moments",
+      "wallWords": [
+        "Read",
+        "Calm",
+        "Clearly"
+      ],
+      "theme": {
+        "bg": "#f2c4d3",
+        "ink": "#351723",
+        "accent": "#8a2557",
+        "border": "rgba(53, 23, 35, 0.16)",
+        "surface": "rgba(255, 255, 255, 0.38)"
+      },
+      "message": "Heal started from a very personal frustration: my health data existed, but it did not help me understand anything.",
+      "intro": "Every few months a blood-test PDF would arrive on WhatsApp or email. I would scan a few numbers, Google one or two terms, and then forget about it completely.",
+      "customMessage": "Live at healapp.co.in. Heal is being built for people whose reports exist, but never quite become useful.",
+      "storySections": [
+        {
+          "label": "The Frustration",
+          "paragraphs": [
+            "The data was there, but there was no continuity. No way to see how things were changing over time. No way to connect one report to another. No way to build a real understanding of my own health.",
+            "And this is not just my problem. This is how healthcare data works for almost everyone. Reports are fragmented, formats are inconsistent, numbers are presented without context, and over time everything becomes a pile of documents you do not revisit."
+          ]
+        },
+        {
+          "label": "The Idea",
+          "paragraphs": [
+            "So I started building Heal, initially just for myself. The idea was simple: what if all these reports could be turned into something structured, trackable, and actually understandable?",
+            "Instead of static PDFs, what if your health looked more like a living system?"
+          ]
+        },
+        {
+          "label": "What Heal Does",
+          "paragraphs": [
+            "Heal lets you upload your medical reports, whether they are blood tests, prescriptions, or anything else you already have.",
+            "Behind the scenes it extracts relevant metrics from messy layouts, groups them into meaningful categories, maps values across time, and generates simple summaries so you do not have to decode everything manually."
+          ]
+        },
+        {
+          "label": "Why It Is Hard",
+          "paragraphs": [
+            "Medical reports are not standardized. Even two labs in the same city can format things completely differently. Units change. Naming conventions change. Sometimes even the same test appears under different labels.",
+            "So a big part of Heal is dealing with this chaos and building systems that can handle messy real-world inputs instead of clean, ideal data."
+          ]
+        },
+        {
+          "label": "What It Is Not",
+          "paragraphs": [
+            "Philosophically, Heal is not trying to be a doctor. It is not trying to replace medical advice or give strict recommendations. It is trying to give you clarity.",
+            "Because most people do not need more reminders or motivation. They need a way to actually see what is going on. When you can clearly see patterns, what is improving, what is getting worse, and what is stable, you naturally make better decisions."
+          ]
+        },
+        {
+          "label": "Where It Stands",
+          "paragraphs": [
+            "Right now Heal is still early. Larger reports can take time to process, some extractions are not perfect yet, and the UI is intentionally minimal.",
+            "But the core idea is working: turning scattered documents into something that feels like a system."
+          ]
+        }
+      ],
+      "story": [
+        "Heal started from a simple frustration: my health data existed, but it did not help me understand anything.",
+        "The product is trying to turn fragmented reports into something structured enough to follow over time and clear enough to be genuinely useful."
+      ],
+      "quote": "Heal is not trying to be a doctor. It is trying to give you clarity.",
+      "buildNotes": [
+        "Extracts relevant metrics from inconsistent medical-report layouts.",
+        "Groups tests into categories like CBC, lipids, and liver function.",
+        "Maps values across time so trends become visible instead of isolated.",
+        "Generates simple summaries so you do not have to decode every report manually."
+      ],
+      "stats": [
+        {
+          "label": "Lens",
+          "value": "Clarity over diagnosis"
+        },
+        {
+          "label": "Surface",
+          "value": "Living health timeline"
+        },
+        {
+          "label": "Domain",
+          "value": "healapp.co.in"
+        }
+      ],
+      "outro": "If you have ever lost track of reports, tried to compare two tests manually and given up, or felt like your health data is there but not actually useful, Heal is being built for that exact problem."
+    }
+  },
+  {
+    "id": "gayathri",
+    "title": "Gayathri",
+    "strongTitle": "Enterprise",
+    "subtitle": "A manufacturing business built on consistency, reliable execution, and the kind of steady work that earns trust over time.",
+    "type": "Brand System",
+    "color": "#d49a45",
+    "img": "project_images/gayathri_thumbnail.png",
+    "featureImage": "project_images/gayathri_thumbnail.png",
+    "website": "gayathri-enterprises.co.in",
+    "gallery": [],
+    "galleryCaptions": [],
+    "tags": [
+      "Next.js",
+      "JSON CMS",
+      "B2B"
+    ],
+    "reader": {
+      "issue": "Issue 03",
+      "layout": "magazine",
+      "kicker": "Reliability over noise",
+      "wallWords": [
+        "Build",
+        "Trust",
+        "Steady"
+      ],
+      "featureCaption": "Gayathri Enterprise — built on consistency, delivered through execution.",
+      "theme": {
+        "bg": "#f5e6b8",
+        "ink": "#2d1a00",
+        "accent": "#7a3800",
+        "border": "rgba(45, 26, 0, 0.15)",
+        "surface": "rgba(255, 250, 235, 0.45)"
+      },
+      "message": "Gayathri Enterprise didn't start with a big vision or a pitch deck. It started the way most real businesses do — by doing the work.",
+      "intro": "Most businesses don't fail because of lack of ambition. They struggle because of inconsistency, unreliable execution, and poor communication.",
+      "customMessage": "Built around doing the basics exceptionally well. Not because it's easy — but because that's exactly where the difference lies.",
+      "storySections": [
+        {
+          "label": "How It Started",
+          "paragraphs": [
+            "Gayathri Enterprise didn't start with a big vision or a pitch deck. It started the way most real businesses do — by doing the work.",
+            "Small orders. Local relationships. Figuring things out on the go. Learning what actually matters and what doesn't. No buzzwords. No startup energy. Just consistency."
+          ]
+        },
+        {
+          "label": "The Pattern",
+          "paragraphs": [
+            "Over time, one thing became clear — most businesses don't fail because of lack of ambition. They struggle because of inconsistency, unreliable execution, and poor communication.",
+            "Deadlines slip. Quality varies. Follow-ups are missed. And trust erodes quietly."
+          ]
+        },
+        {
+          "label": "What It Is Built Around",
+          "paragraphs": [
+            "Gayathri Enterprise is built around doing the basics exceptionally well: showing up on time, delivering what was promised, maintaining consistent quality, and keeping communication clear and straightforward.",
+            "It sounds simple. It isn't. But that's exactly where the difference lies."
+          ]
+        },
+        {
+          "label": "What It Is Not",
+          "paragraphs": [
+            "This isn't about scaling fast or chasing trends. It's about building something steady. Something people can rely on.",
+            "The kind of business where relationships matter more than transactions, and where work speaks louder than marketing."
+          ]
+        },
+        {
+          "label": "The Belief",
+          "paragraphs": [
+            "There's no complicated philosophy behind it. Just a belief that if you do honest work, stay consistent, and respect people's time and trust — things compound over time."
+          ]
+        },
+        {
+          "label": "Where It Stands",
+          "paragraphs": [
+            "Gayathri Enterprise is still growing. Still learning. Still improving with every project. But the foundation is clear — reliability over noise. Execution over promises.",
+            "If you're looking for flashy presentations and big claims, this probably isn't it. But if you value consistency, clarity, and getting things done properly — that's where Gayathri Enterprise fits in."
+          ]
+        }
+      ],
+      "story": [],
+      "quote": "Reliability over noise. Execution over promises.",
+      "buildNotes": [
+        "Shows up on time, every time — no rescheduling without reason.",
+        "Delivers exactly what was quoted, with no hidden changes or last-minute surprises.",
+        "Maintains consistent quality regardless of order size or timeline pressure."
+      ],
+      "stats": [
+        {
+          "label": "Approach",
+          "value": "Reliability over noise"
+        },
+        {
+          "label": "Foundation",
+          "value": "Execution over promises"
+        },
+        {
+          "label": "Type",
+          "value": "B2B manufacturing"
+        }
+      ],
+      "outro": "If you value consistency, clarity, and getting things done properly — that's where Gayathri Enterprise fits in."
+    }
+  }
+]

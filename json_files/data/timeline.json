@@ -1,0 +1,157 @@
+[
+  {
+    "year": "Now",
+    "title": "The Lab",
+    "role": "Product & AI",
+    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop",
+    "headline": "Turning ambiguous business asks into grounded AI products and working systems.",
+    "description": "This is where the earlier chapters converge: product strategy, applied AI, and a bias toward experimentation that stays close to real constraints.\n\nThe interesting challenge is rarely the model in isolation. It is the translation layer around it: framing the brief, understanding the workflow, aligning stakeholders, and shaping the product so the intelligence feels useful instead of theatrical.\n\nThat is the part I enjoy most now: taking a fuzzy ask and turning it into something people can actually adopt.",
+    "carry": "Systems thinking, delivery discipline, and stakeholder translation now show up inside AI product work instead of sitting beside it.",
+    "tags": [
+      "Applied AI",
+      "Product Strategy",
+      "Workflow Design"
+    ],
+    "insights": [
+      {
+        "label": "Operating Mode",
+        "text": "Frame the problem, shape the workflow, prototype the intelligence, then tighten the product story around it."
+      },
+      {
+        "label": "Where The Leverage Is",
+        "text": "Useful AI needs guardrails, UX clarity, and business alignment around the model."
+      },
+      {
+        "label": "Current Bias",
+        "text": "Build things that can survive contact with actual users, not just polished demos."
+      }
+    ],
+    "type": "job"
+  },
+  {
+    "year": "2021",
+    "title": "Deloitte",
+    "role": "Advisory",
+    "image": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1200&auto=format&fit=crop",
+    "headline": "Learning to keep architecture, delivery, and executive narrative moving together.",
+    "description": "This chapter made enterprise transformation feel operational instead of theoretical. I worked across Salesforce programs where delivery only moved cleanly if architecture, stakeholder alignment, and execution discipline moved together.\n\nIt sharpened the ability to hold multiple altitudes at once: sprint detail, program risk, and sponsor narrative.\n\nThe lesson that stayed with me is simple. Large initiatives rarely stall because the tool is weak. They stall when the system around the tool is unclear.",
+    "carry": "This is where multi-layer thinking became muscle memory: keep the delivery engine moving without losing the strategic thread.",
+    "tags": [
+      "Enterprise Delivery",
+      "Stakeholder Alignment",
+      "Platform Strategy"
+    ],
+    "insights": [
+      {
+        "label": "Pressure Test",
+        "text": "Large programs expose exactly where process, ownership, and tooling drift apart."
+      },
+      {
+        "label": "What Sharpened",
+        "text": "Translating across sponsors, delivery teams, and platform constraints without losing momentum."
+      },
+      {
+        "label": "Enduring Lesson",
+        "text": "Clarity around the system matters as much as the technology sitting inside it."
+      }
+    ],
+    "type": "job"
+  },
+  {
+    "year": "2019",
+    "title": "Infosys",
+    "role": "Consulting",
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop",
+    "headline": "The place where enterprise software stopped being abstract and became operational.",
+    "description": "Infosys was the foundation chapter. Salesforce brought me in, but the deeper education was seeing how enterprise software is actually shipped: requirements, handoffs, defects, releases, and production stability.\n\nI moved from configuration-heavy work into coordinating delivery across developers and testers, which sharpened both technical judgment and team rhythm.\n\nThat discipline still sits underneath the newer AI and product work. It taught me to respect execution, not just ideas.",
+    "carry": "Delivery rhythm, technical judgment, and respect for operational detail all started taking shape here.",
+    "tags": [
+      "Salesforce Systems",
+      "Delivery Foundations",
+      "Team Leadership"
+    ],
+    "insights": [
+      {
+        "label": "Foundation",
+        "text": "Learn the mechanics of software delivery before trying to make it look elegant."
+      },
+      {
+        "label": "What Changed",
+        "text": "The work expanded from configuration into coordinating the people and flow around delivery."
+      },
+      {
+        "label": "Still True",
+        "text": "Good systems are built by consistency, not just flashes of insight."
+      }
+    ],
+    "type": "job"
+  },
+  {
+    "year": "2017",
+    "title": "Logistics",
+    "role": "Global Ops",
+    "image": "./timeline_images/timeline_logistics.png",
+    "headline": "Systems thinking before software: routes, delays, suppliers, and exceptions in the real world.",
+    "description": "Before tech, logistics taught me systems in the physical world. Air and sea movements, supplier coordination, time zones, and constant exceptions meant the plan changed while the work was still in motion.\n\nThat environment built pattern recognition, escalation judgment, and calm under pressure.\n\nEven now, when a workflow feels tangled, I often think about it like operations: where is the bottleneck, what is slipping between handoffs, and how do we restore flow.",
+    "carry": "The instinct to trace bottlenecks, handoffs, and failure points still comes from this chapter.",
+    "tags": [
+      "Operations Design",
+      "Flow Control",
+      "Global Coordination"
+    ],
+    "insights": [
+      {
+        "label": "Live Conditions",
+        "text": "Nothing stayed still for long, so the work demanded continuous adjustment instead of rigid plans."
+      },
+      {
+        "label": "What Sharpened",
+        "text": "Pattern recognition and the ability to keep multiple moving parts coherent under pressure."
+      },
+      {
+        "label": "Why It Matters Now",
+        "text": "Complex digital systems still behave like operations when they hit the real world."
+      }
+    ],
+    "type": "job"
+  },
+  {
+    "year": "2015",
+    "title": "Academics",
+    "role": "The Baseline",
+    "image": "./timeline_images/timeline_academics.png",
+    "headline": "A technical foundation that later picked up business language and operating context.",
+    "description": "Electronics and Telecommunication built the instinct for structure: signals, systems, dependencies, and debugging.\n\nLater, a move into Marketing and Operations added a business lens around positioning, adoption, and practical relevance.\n\nThat combination still defines the way I work. I am usually most useful when technical clarity and commercial context have to coexist in the same conversation.",
+    "carry": "The mix of technical structure and commercial context started here and still shapes how problems get framed.",
+    "tags": [
+      "Systems Thinking",
+      "Marketing & Operations",
+      "Technical Foundations"
+    ],
+    "insights": [
+      {
+        "label": "Technical Base",
+        "text": "Learn to think in systems, dependencies, and signals before the titles get more complicated."
+      },
+      {
+        "label": "Business Lens",
+        "text": "Understand how products are adopted and made meaningful outside the technical core."
+      },
+      {
+        "label": "Lasting Combination",
+        "text": "The best work often sits where engineering logic and business clarity meet."
+      }
+    ],
+    "type": "academic",
+    "academics": [
+      {
+        "degree": "PGDM Marketing & Operations",
+        "school": "Narsee Monjee Institute"
+      },
+      {
+        "degree": "B.E. Electronics & Telecom",
+        "school": "Mumbai University"
+      }
+    ]
+  }
+]

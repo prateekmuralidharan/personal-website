@@ -1,0 +1,6 @@
+# Internal / dev only
+CLAUDE.md
+docs/
+prototypes/
+.vscode/
+.DS_Store

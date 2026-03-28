@@ -1,0 +1,45 @@
+[
+  {
+    "date": "2025.11.08",
+    "mood": "Therapy-core 🎯",
+    "title": "The Big Three Perfection Scale",
+    "content": [
+      "While talking to a therapist friend, we somehow ended up building this perfectionist test. It's a fun way to see if that tiny voice in your head demanding perfection is just passion… or a personality trait. 😅",
+      "No data's saved — just explore, download your result, or best of all, show it to your therapist and have a laugh."
+    ],
+    "link": {
+      "href": "https://pexldev.github.io/BTPS/btps_headspace/",
+      "label": "Run Test -->"
+    }
+  },
+  {
+    "date": "2025.11.08",
+    "mood": "Mind-bent 🚀",
+    "title": "Joe Rogan x Elon Musk: When Space Meets Nonsense",
+    "content": [
+      "Podcast started with SpaceX, ended with we're living in a simulation. In between? Flying Teslas, fake Social Security numbers for dead people, and death threats over DOGE and Politics."
+    ],
+    "media": {
+      "type": "youtube",
+      "src": "https://www.youtube.com/embed/O4wBUysNe2k",
+      "title": "YouTube video player"
+    }
+  },
+  {
+    "date": "2026.01.27",
+    "mood": "Shipped 🩺",
+    "title": "Introducing heal: Your Digital Health Translator",
+    "media": {
+      "type": "image",
+      "src": "./project_images/heal_thumbnail.png",
+      "alt": "heal — Digital Health Translator"
+    },
+    "content": [
+      "heal is an AI-powered companion that makes sense of your medical reports and prescriptions. It translates complex jargon into simple language, organizes your health history into easy-to-read charts."
+    ],
+    "link": {
+      "href": "https://healapp.co.in",
+      "label": "Initialize App -->"
+    }
+  }
+]

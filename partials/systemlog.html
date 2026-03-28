@@ -1,0 +1,135 @@
+<!-- SOCIALS TAPE TRIGGER (Left Edge) -->
+    <button class="socials-trigger link-hover" id="openSocialsBtn">
+        <span class="socials-text">[ SOCIALS ]</span>
+    </button>
+
+    <!-- SOCIALS DRAWER OVERLAY -->
+    <aside id="socials-drawer" data-lenis-prevent>
+        <div class="mac-window-controls socials-window-controls">
+            <button class="mac-btn close-btn" title="Close" aria-label="Close"></button>
+            <button class="mac-btn minimize-btn" title="Minimize" aria-label="Minimize"></button>
+            <button class="mac-btn maximize-btn" title="Maximize" aria-label="Maximize"></button>
+        </div>
+
+        <div class="socials-shell">
+            <div class="socials-head">
+                <p class="socials-kicker">[ SOCIAL SIGNALS ]</p>
+                <h2 class="socials-header">Socials</h2>
+                <p class="socials-copy">
+                    Three channels. Pick the surface that matches the kind of signal you want.
+                </p>
+            </div>
+
+            <div class="socials-directory">
+                <a href="https://www.linkedin.com/in/prateek-muraleedharan" target="_blank" rel="noreferrer" class="social-row link-hover">
+                    <span class="social-row-index">01</span>
+                    <div class="social-row-main">
+                        <span class="social-row-label">LinkedIn</span>
+                        <strong class="social-row-handle">prateek-muraleedharan</strong>
+                        <p class="social-row-copy">Professional context, product thinking, and the clearer narrative.</p>
+                    </div>
+                    <div class="social-row-meta">
+                        <span class="social-row-state">Professional</span>
+                        <span class="social-row-arrow">Open</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com/prateekmuralidharan" target="_blank" rel="noreferrer" class="social-row link-hover">
+                    <span class="social-row-index">02</span>
+                    <div class="social-row-main">
+                        <span class="social-row-label">GitHub</span>
+                        <strong class="social-row-handle">prateekmuralidharan</strong>
+                        <p class="social-row-copy">Repos, prototypes, and the visible traces of how things are assembled.</p>
+                    </div>
+                    <div class="social-row-meta">
+                        <span class="social-row-state">Build Surface</span>
+                        <span class="social-row-arrow">Open</span>
+                    </div>
+                </a>
+            </div>
+
+            <p class="socials-footnote">LinkedIn for context. GitHub for builds.</p>
+        </div>
+    </aside>
+
+<!-- SYSTEM LOG TAPE TRIGGER (Right Edge) -->
+    <button class="dev-log-trigger link-hover" id="openDevLogBtn">
+        <span class="dev-log-text">[ SYSTEM_LOG ]</span>
+    </button>
+
+    <!-- NEW DRAWER OVERLAY -->
+    <div id="dev-log-drawer" data-lenis-prevent>
+        <div class="mac-window-controls">
+            <button class="mac-btn close-btn" title="Close" aria-label="Close"></button>
+            <button class="mac-btn minimize-btn" title="Minimize" aria-label="Minimize"></button>
+            <button class="mac-btn maximize-btn" title="Maximize" aria-label="Maximize"></button>
+        </div>
+        
+        <h2 class="drawer-header">System Log</h2>
+        <div id="typewriter-text" class="drawer-subtitle"></div>
+        <!-- entries injected by scripts/systemlog.js -->
+    </div>
+
+    <section class="system-log-rail-section" id="system-log-feed">
+        <div class="system-log-rail-header">
+            <div>
+                <p class="system-log-rail-kicker">[ SYSTEM LOG / LIVE RAIL ]</p>
+                <h2 class="system-log-rail-title">Signals still moving through the lab.</h2>
+            </div>
+            <p class="system-log-rail-copy">
+                The side drawer stays for deep reading. This pass keeps the same notes visible in the main flow.
+                Horizontal gestures push the rail faster. Vertical scroll moves you forward.
+            </p>
+        </div>
+
+        <div class="system-log-rail-viewport" id="system-log-rail-viewport" aria-label="System log highlights moving horizontally">
+            <div class="system-log-rail-track" id="system-log-rail-track"></div>
+        </div>
+    </section>
+
+    <footer class="lab-footer" id="site-footer">
+        <div class="lab-footer-wordmark" aria-hidden="true">PRATEEK_M</div>
+
+        <div class="lab-footer-grid">
+            <div class="lab-footer-intro">
+                <p class="lab-footer-kicker">[ FINAL LAYER ]</p>
+                <h2 class="lab-footer-title">Built with structure, curiosity, and a low tolerance for forgettable software.</h2>
+                <p class="lab-footer-note">
+                    The lab stays in motion. Projects ship, systems evolve, and the log keeps collecting new signals.
+                </p>
+            </div>
+
+            <div class="lab-footer-panel">
+                <span class="lab-footer-panel-label">Available For</span>
+                <p class="lab-footer-copy">
+                    Product systems, AI experiments, interface direction, and briefs that need both business clarity and technical restraint.
+                </p>
+                <div class="lab-footer-actions">
+                    <button type="button" class="lab-footer-btn system-log-open-trigger link-hover">Open System Log</button>
+                    <button type="button" class="lab-footer-btn lab-footer-btn-secondary socials-open-trigger link-hover">Open Socials</button>
+                    <a href="#feed" class="lab-footer-btn lab-footer-btn-secondary link-hover">Back to Timeline</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="lab-footer-strip">
+            <div class="lab-footer-cell">
+                <span class="lab-footer-cell-label">Base</span>
+                <strong class="lab-footer-cell-value">India</strong>
+            </div>
+            <div class="lab-footer-cell">
+                <span class="lab-footer-cell-label">Mode</span>
+                <strong class="lab-footer-cell-value">Curious Builder</strong>
+            </div>
+            <div class="lab-footer-cell">
+                <span class="lab-footer-cell-label">Channels</span>
+                <strong class="lab-footer-cell-value">LinkedIn / GitHub / X</strong>
+            </div>
+        </div>
+
+        <div class="lab-footer-meta">
+            <span>Prateek Muraleedharan</span>
+            <span>Digital Lab</span>
+            <span>Systems, experiments, writings.</span>
+        </div>
+    </footer>
